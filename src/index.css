@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Warna manekin (dipakai di SVG, jadi tetap CSS variable) */
+:root {
+  color-scheme: light dark;
+  --body: #CDD2D8;
+  --body-hi: #E9ECEF;
+  --body-line: #B4BBC3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --body: #5F6B77;
+    --body-hi: #84919D;
+    --body-line: #77838F;
+  }
+}
+
+/* Animasi melayang pelan untuk kartu pakaian di beranda */
+   @keyframes float {
+     0%, 100% { transform: translateY(0); }
+     50% { transform: translateY(-8px); }
+   }

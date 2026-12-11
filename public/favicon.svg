@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#245E72" />
+      <stop offset="100%" stop-color="#143743" />
+    </linearGradient>
+    <linearGradient id="curveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Latar Belakang Squircle Modern -->
+  <rect width="64" height="64" rx="16" fill="url(#bgGrad)" />
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5" />
+
+  <!-- Monogram S bergaya Pita Ukur / Siluet Fashion Tubuh -->
+  <g filter="url(#shadow)">
+    <!-- Pita S -->
+    <path
+      d="M39 18.5C37 16 33.5 15 29 15C21.5 15 17 19 17 25C17 33.5 35 30.5 35 39C35 44.5 30.5 48 24 48C19 48 15 45.5 13 42.5"
+      stroke="url(#curveGrad)"
+      stroke-width="5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
+    <!-- Garis pita ukur aksen (garis-garis kecil penanda ukuran) -->
+    <line x1="22" y1="16.5" x2="22" y2="19.5" stroke="#245E72" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="26" y1="15.5" x2="26" y2="18.5" stroke="#245E72" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="30" y1="38" x2="30" y2="41" stroke="#245E72" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="26" y1="44.5" x2="26" y2="47.5" stroke="#245E72" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- Titik aksen emas khas SizeKu. -->
+    <circle cx="47" cy="45" r="4" fill="url(#amberGrad)" />
+  </g>
+</svg>
